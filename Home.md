@@ -1,4 +1,4 @@
-Welcome to the Azure Arc Jumpstart Docs Wiki. These pages are primarily intended for those looking for FAQs and troubleshooting guides or wish to contribute to this repository. 
+Welcome to the Azure Arc Jumpstart Docs Wiki. These pages are primarily intended for those looking for FAQs, troubleshooting and configuration guidance. 
 
 Refer to the sidebar (on the right) for information on different topics related to Arc Jumpstart Docs.
 
